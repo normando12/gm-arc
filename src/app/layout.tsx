@@ -16,7 +16,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "GM ARC — Tap to GM on Arc",
+  title: "GM ARC",
   description:
     "Say good morning onchain on Arc mainnet. Free daily GM, or send GM+ to a fren. Gm on @arc.",
   icons: {
